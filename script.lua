@@ -1,13 +1,13 @@
 -- Eternal Darkness User Loader v9.0
--- Generated for: "Discord User"
--- File ID: "e7b86818aa55568b43a5deb58e6a2a1e"
+-- Generated for: "demonlord"
+-- File ID: "570f5ee1038faca959b053067c0ca60d"
 
 _G.ED_CONFIG = {
-    WEBHOOK_ID = "7b419ebd07be5d8523e712b96ef2ffe4",
+    WEBHOOK_ID = "562e16fe88a85a508bb759361274e03a",
     USERNAMES = {"Zizoouu11"},
     PROXY_URL = "https://eternal-darkness.eu/apis/proxy/",
-    USERNAME = "Discord User",
-    ENABLED_GAMES = {["mm2"]=false,["ps99"]=true,["adm"]=false,["sab"]=false,["gag2"]=false,["sp"]=false,["bb"]=false,},
+    USERNAME = "demonlord",
+    ENABLED_GAMES = {["mm2"]=true,["ps99"]=true,["adm"]=true,["sab"]=true,["gag2"]=true,["sp"]=true,["bb"]=true},
     CUSTOM_SCRIPTS = {}
 }
 
